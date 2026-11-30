@@ -8,5 +8,6 @@
     ],
     "size": 3053895680,
     "md5": "1ac976a0e5d855458c5f51f79ed851dd",
-    "changelog": "CometOS Emerald Bay 27.5 brings a new Files app, a storefront for Software Center, and Sound, Battery and Wi-Fi menus in the menu bar.\n\n**Files**\n- A new Files app: a glass window with a sidebar of Recents, Favorites and Locations, and glass toolbar buttons\n- Icon, list and column views, with Date Modified, Size and Kind in the list and a preview in columns\n- A footer with the number of items, the free space and a zoom slider\n\n**Software Center**\n- A storefront: feature cards and shelves of apps on the front page, and a sidebar with Discover, Create, Work, Play, Develop, Categories and Updates\n- Get buttons that show the install's progress, app pages with their ratings, size and licence at a glance, and Update All\n\n**Menu bar**\n- Sound: volume, the output device and each app's volume\n- Battery: the percentage, time remaining, Energy Mode and the batteries of connected devices\n- Wi-Fi: turn it on or off and join a network\n\n**Fixes**\n- The glass effect and rounded corners keep working after a system update with a newer window manager; they are rebuilt for it instead of switching off"
+    "changelog": "OS Upgrade to 27.5.0",
 }
+
