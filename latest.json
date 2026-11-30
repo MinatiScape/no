@@ -1,12 +1,12 @@
 {
-    "version": "27.3.1",
+    "version": "27.5.0",
     "codename": "Emerald Bay",
-    "filename": "cometos-27.3.1-102d522-20261115-x86_64.iso",
-    "url": "https://master.dl.sourceforge.net/project/cometlinux/27.3.1/cometos-27.3.1-102d522-20261115-x86_64.iso",
+    "filename": "cometos-27.5.0-331281c-20261130-x86_64.iso",
+    "url": "https://master.dl.sourceforge.net/project/cometlinux/27.5.0/cometos-27.5.0-331281c-20261130-x86_64.iso",
     "mirrors": [
-        "https://downloads.sourceforge.net/project/cometlinux/27.3.1/cometos-27.3.1-102d522-20261115-x86_64.iso"
+        "https://downloads.sourceforge.net/project/cometlinux/27.5.0/cometos-27.5.0-331281c-20261130-x86_64.iso"
     ],
-    "size": 2953330688,
-    "md5": "ba19628d7dabd6e89bc4c2ba883d1afa",
-    "changelog": "CometOS Emerald Bay 27.3.1 Release brings back the menus of GTK 3 apps.\n\n**Fixes**\n- GTK 3 apps such as DeaDBeeF show their menus in their window again; they had disappeared, appearing neither in the window nor in the menu bar"
+    "size": 3053895680,
+    "md5": "1ac976a0e5d855458c5f51f79ed851dd",
+    "changelog": "CometOS Emerald Bay 27.5 brings a new Files app, a storefront for Software Center, and Sound, Battery and Wi-Fi menus in the menu bar.\n\n**Files**\n- A new Files app: a glass window with a sidebar of Recents, Favorites and Locations, and glass toolbar buttons\n- Icon, list and column views, with Date Modified, Size and Kind in the list and a preview in columns\n- A footer with the number of items, the free space and a zoom slider\n\n**Software Center**\n- A storefront: feature cards and shelves of apps on the front page, and a sidebar with Discover, Create, Work, Play, Develop, Categories and Updates\n- Get buttons that show the install's progress, app pages with their ratings, size and licence at a glance, and Update All\n\n**Menu bar**\n- Sound: volume, the output device and each app's volume\n- Battery: the percentage, time remaining, Energy Mode and the batteries of connected devices\n- Wi-Fi: turn it on or off and join a network\n\n**Fixes**\n- The glass effect and rounded corners keep working after a system update with a newer window manager; they are rebuilt for it instead of switching off"
 }
