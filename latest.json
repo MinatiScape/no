@@ -9,5 +9,5 @@
     ],
     "size": 3071705088,
     "md5": "bcfd91a0ee74538e8faa67812c78ed2a",
-    "changelog": "CometOS Emerald Bay 27.5.1 brings Quick Preview back to Files, Reduce Transparency, familiar keyboard shortcuts, and a smoother desktop on laptops with Intel graphics.\n\n**New**\n- Quick Preview in Files: press Space on a file to preview it, and again to close\n- Reduce Transparency in Settings › Displays: the menu bar, Dock, menus, sidebars and windows become solid instead of glass\n- Keyboard shortcuts: Meta+Shift+3, 4 and 5 for screenshots, Ctrl+Meta+Space for emoji, Ctrl+Meta+Q to lock, Meta+Alt+Esc for Force Quit and Ctrl+Meta+F for full screen\n- Pairing a Bluetooth keyboard or other device from Settings shows the code to type or confirm, and says why a pairing failed\n\n**Smoother**\n- The glass effect no longer draws behind windows where it can't be seen, which made the desktop lag on integrated graphics\n- On Intel's integrated graphics, the glass uses a lighter recipe\n- On 11th-generation Intel laptops, the built-in screen no longer stutters (Panel Self Refresh is turned off on them)"
+    "changelog": "27.5.1"
 }
