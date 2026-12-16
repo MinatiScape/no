@@ -1,13 +1,13 @@
 {
-    "version": "27.5.1",
+    "version": "27.5.2",
     "codename": "Emerald Bay",
-    "filename": "cometos-27.5.1-f808f98-20261215-x86_64.iso",
-    "url": "https://downloads.cometos.online/27.5.1/cometos-27.5.1-f808f98-20261215-x86_64.iso",
+    "filename": "cometos-27.5.2-2d0ca2b-20261216-x86_64.iso",
+    "url": "https://downloads.cometos.online/27.5.2/cometos-27.5.2-2d0ca2b-20261216-x86_64.iso",
     "mirrors": [
-        "https://master.dl.sourceforge.net/project/cometlinux/27.5.1/cometos-27.5.1-f808f98-20261215-x86_64.iso",
-        "https://downloads.sourceforge.net/project/cometlinux/27.5.1/cometos-27.5.1-f808f98-20261215-x86_64.iso"
+        "https://master.dl.sourceforge.net/project/cometlinux/27.5.2/cometos-27.5.2-2d0ca2b-20261216-x86_64.iso",
+        "https://downloads.sourceforge.net/project/cometlinux/27.5.2/cometos-27.5.2-2d0ca2b-20261216-x86_64.iso"
     ],
-    "size": 3071705088,
-    "md5": "bcfd91a0ee74538e8faa67812c78ed2a",
-    "changelog": "27.5.1"
+    "size": 3373400064,
+    "md5": "202e68d703cda56451cff2ea8111264b",
+    "changelog": "Release 27.5.2, This includes general security & bug fixes. To learn more visit cometos.online"
 }
