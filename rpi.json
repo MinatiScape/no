@@ -1,0 +1,13 @@
+{
+    "version": "27.5.2",
+    "codename": "Emerald Bay",
+    "filename": "cometos-27.5.2-0d7b5d9-20261217-rpi.iso",
+    "url": "https://downloads.cometos.online/27.5.2/cometos-27.5.2-0d7b5d9-20261217-rpi.iso",
+    "mirrors": [
+        "https://master.dl.sourceforge.net/project/cometlinux/27.5.2/cometos-27.5.2-0d7b5d9-20261217-rpi.iso",
+        "https://downloads.sourceforge.net/project/cometlinux/27.5.2/cometos-27.5.2-0d7b5d9-20261217-rpi.iso"
+    ],
+    "size": 3373400064,
+    "md5": "202e68d703cda56451cff2ea8111264b",
+    "changelog": "Initial Release of CometOS for RaspberryPi"
+}
