@@ -7,7 +7,7 @@
         "https://master.dl.sourceforge.net/project/cometlinux/27.5.2/cometos-27.5.2-0d7b5d9-20261217-arm64.iso",
         "https://downloads.sourceforge.net/project/cometlinux/27.5.2/cometos-27.5.2-0d7b5d9-20261217-arm64.iso"
     ],
-    "size": 3373400064,
-    "md5": "202e68d703cda56451cff2ea8111264b",
+    "size": 2898028544,
+    "md5": "e4b204911f39cb7f9ae2b3b57b0fa800",
     "changelog": "Initial Release of CometOS ARM64"
 }
