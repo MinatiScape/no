@@ -2,8 +2,9 @@
     "version": "27.5.5",
     "codename": "Emerald Bay",
     "filename": "cometos-27.5.5-15a73e4-20261222-arm64.iso",
-    "url": "https://master.dl.sourceforge.net/project/cometlinux/27.5.5/cometos-27.5.5-15a73e4-20261222-arm64.iso",
+    "url": "https://downloads.cometos.online/27.5.5/cometos-27.5.5-15a73e4-20261222-arm64.iso",
     "mirrors": [
+        "https://master.dl.sourceforge.net/project/cometlinux/27.5.5/cometos-27.5.5-15a73e4-20261222-arm64.iso",
         "https://downloads.sourceforge.net/project/cometlinux/27.5.5/cometos-27.5.5-15a73e4-20261222-arm64.iso"
     ],
     "size": 3057633280,
